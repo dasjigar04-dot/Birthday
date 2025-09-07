@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap');
+
+    @tailwind base;
+    @tailwind components;
+    @tailwind utilities;
+
+    :root {
+      --background: 0 0% 100%; /* Light mode background */
+      --foreground: 222.2 84% 4.9%; /* Light mode text */
+
+      --card: 0 0% 100%;
+      --card-foreground: 222.2 84% 4.9%;
+
+      --popover: 0 0% 100%;
+      --popover-foreground: 222.2 84% 4.9%;
+
+      --primary: 330, 80%, 55%; /* A vibrant pink, adjust as needed */
+      --primary-foreground: 0 0% 100%;
+
+      --secondary: 210 40% 96.1%;
+      --secondary-foreground: 222.2 47.4% 11.2%;
+
+      --muted: 210 40% 96.1%;
+      --muted-foreground: 216 12.2% 65.1%;
+
+      --accent: 210 40% 96.1%;
+      --accent-foreground: 222.2 47.4% 11.2%;
+
+      --destructive: 0 84.2% 60.2%;
+      --destructive-foreground: 0 0% 100%;
+
+      --border: 214.3 31.8% 91.4%;
+      --input: 214.3 31.8% 91.4%;
+      --ring: 330, 80%, 55%;
+
+      --radius: 0.5rem;
+
+      --font-sans: 'Poppins', sans-serif;
+      --font-dreamy: 'Dancing Script', cursive;
+    }
+    
+    .dark {
+      --background: 222.2 84% 4.9%; /* Dark mode background */
+      --foreground: 210 40% 98%; /* Dark mode text */
+
+      --card: 222.2 84% 4.9%;
+      --card-foreground: 210 40% 98%;
+
+      --popover: 222.2 84% 4.9%;
+      --popover-foreground: 210 40% 98%;
+
+      --primary: 330, 70%, 65%; /* Lighter pink for dark mode */
+      --primary-foreground: 0 0% 100%;
+
+      --secondary: 217.2 32.6% 17.5%;
+      --secondary-foreground: 210 40% 98%;
+
+      --muted: 217.2 32.6% 17.5%;
+      --muted-foreground: 215 20.2% 65.1%;
+
+      --accent: 217.2 32.6% 17.5%;
+      --accent-foreground: 210 40% 98%;
+
+      --destructive: 0 62.8% 30.6%;
+      --destructive-foreground: 0 0% 100%;
+
+      --border: 217.2 32.6% 17.5%;
+      --input: 217.2 32.6% 17.5%;
+      --ring: 330, 70%, 65%;
+    }
+
+    body {
+      @apply bg-soft-cream text-text-dark font-sans;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow-x: hidden; /* Prevent horizontal scroll */
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      @apply font-dreamy text-text-dreamy;
+    }
+
+    /* Ensure container respects padding and doesn't cause overflow */
+    .container {
+      @apply w-full;
+    }
+
+    /* General responsive typography */
+    html {
+      font-size: 100%; /* 16px base */
+    }
+
+    @screen sm {
+      html {
+        /* font-size: 106.25%; /* ~17px for slightly larger text on small screens if desired */
+      }
+    }
+    
+    /* Animation for fade-in effect */
+    .animate-fadeIn {
+      animation: fadeInAnimation 0.7s ease-in-out forwards;
+    }
+
+    @keyframes fadeInAnimation {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    /* Animation for slide in up effect */
+    .animate-slideInUp {
+      animation: slideInUpAnimation 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+    }
+
+    @keyframes slideInUpAnimation {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
